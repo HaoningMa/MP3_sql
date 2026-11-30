@@ -1,0 +1,13 @@
+{
+  "base_model": "Qwen/Qwen3-0.6B",
+  "base_revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "training_tasks": 96,
+  "epochs": 1,
+  "max_length": 704,
+  "rank": 8,
+  "learning_rate": 0.0002,
+  "gradient_accumulation": 4,
+  "save_every": 0,
+  "elapsed_seconds": 942.2278657000279,
+  "data": "train_memory.jsonl"
+}
